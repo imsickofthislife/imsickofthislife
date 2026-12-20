@@ -1,5 +1,9 @@
-hi im sick. i enjoy tinkering with open-source forks, ios customization, and minimal interfaces.
+╔═════════════════════════════════════╗
+║  // imsickofthislife                ║
+║  >> ios tinkerer & builder          ║
+╚═════════════════════════════════════╝
 
-• current project: custom fork of ios minecraft launcher
-
-• exploring: objective-c, rust, and uikit
+• tinkering with open-source forks, ios customization, and lightweight interfaces.
+• building: custom minecraft launcher for ios
+• exploring: objective-c, swift, rust, and uikit
+• focus: clean ui & low-memory performances 
