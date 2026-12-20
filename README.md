@@ -1,11 +1,5 @@
-  +-----------------------------------+
+hi im sick. i enjoy tinkering with open-source forks, ios customization, and minimal interfaces.
 
-  |  > [imsickofthislife] // dev & builder   |
-  +-----------------------------------+
+• current project: custom fork of ios minecraft launcher
 
-
-I enjoy tinkering with open-source forks, iOS customization, and minimal interfaces.
-
-• Current project: Custom fork of iOS Minecraft launcher
-
-• Exploring: Objective-C, Rust, UIKit
+• exploring: objective-c, rust, and uikit
